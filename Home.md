@@ -52,7 +52,7 @@ Source driving 환경 설정에 필요한 cscope와 ctag를 빌드하기 위해 
     make bcm2709_defconfig
     make -j8 O=. SRCARCH=arm SUBARCH=bcm cscope tags
     ```
-4. vim plugin 설정 (사용하시는 환경이 있으시면 패스하셔도 됩니다.)
+4. vim plugin 설정 (아래부터는 사용하시는 환경있다면, 패스하셔도 좋습니다.)
     ```
     sudo apt-get install vim
     mkdir -p ~/.vim/autoload ~/.vim/bundle
@@ -70,6 +70,22 @@ Source driving 환경 설정에 필요한 cscope와 ctag를 빌드하기 위해 
     ```
 6. cscope-maps 받기
     `git clone https://github.com/joe-skb7/cscope-maps.git ~/.vim/bundle/cscope-maps`
+
+7. 기본적인 설정이 완료되었습니다. 잘 설치가 되었는지 확인하기 위해 소스코드를 확인해봅시다.
+    ```
+    cd ~/work/linux
+    vi arch/arm/boot/compressed/head.S
+    ```
+    17번 라인의 AR_CLASS로 커서 이동, 해당 커서에서 "CTRL + ]" key를 동시에 누르면 4개정도의 AR_CLASS가 보이게 됩니다.\
+    3을 입력하고 엔터를 누르면 해당 위치로 이동하게됩니다.
+
+
+   
+    
+
+
+
+
 
 References
 * https://www.raspberrypi.org/documentation/linux/kernel/building.md
