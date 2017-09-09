@@ -44,9 +44,6 @@ Source driving 환경 설정에 필요한 cscope와 ctag를 빌드하기 위해 
     입력한 내용 적용\
     `source ~/.bashrc`
 
-kernel source 및 toolchain 설정에 아래 사이트를 참고하였습니다.\
-https://www.raspberrypi.org/documentation/linux/kernel/building.md
-
 3. cscope, ctags 설치 및 빌드
 
     ```
@@ -74,6 +71,6 @@ https://www.raspberrypi.org/documentation/linux/kernel/building.md
 6. cscope-maps 받기
     `git clone https://github.com/joe-skb7/cscope-maps.git ~/.vim/bundle/cscope-maps`
 
-
-cscope 및 ctag 설정에 아래 사이트 참고하였습니다.\
-https://stackoverflow.com/questions/33676829/vim-configuration-for-linux-kernel-development
+References
+* https://www.raspberrypi.org/documentation/linux/kernel/building.md
+* https://stackoverflow.com/questions/33676829/vim-configuration-for-linux-kernel-development
