@@ -42,38 +42,36 @@ Source driving 환경 설정에 필요한 cscope와 ctag를 빌드하기 위해 
     입력한 내용 적용\
     `source ~/.bashrc`
 
-*참조
+kernel source 및 toolchain 설정에 아래 사이트를 참고하였습니다.\
 https://www.raspberrypi.org/documentation/linux/kernel/building.md
 
-3. cscope, ctags 설치
+3. cscope, ctags 설치 및 빌드
 
-    `sudo apt-get install ctags cscope`
     ```
-    cd ~/work/linu치x
+    sudo apt-get install ctags cscope
+    cd ~/work/linux
     make bcm2709_defconfig
     make -j8 O=. SRCARCH=arm SUBARCH=bcm cscope tags
     ```
+4. vim plugin 설정 (사용하시는 환경이 있으시면 패스하셔도 됩니다.)
+    ```
+    sudo apt-get install vim
+    mkdir -p ~/.vim/autoload ~/.vim/bundle
+    curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
+    ```
+5. ~/.vimrc 파일을 설정
+
+    `vi ~/.vimrc`
+
+    아래 내용 입력
+    ```
+    execute pathogen#infect()
+    syntax on
+    filetype plugin indent on
+    ```
+6. cscope-maps 받기
+    `git clone https://github.com/joe-skb7/cscope-maps.git ~/.vim/bundle/cscope-maps`
 
 
-아래 사이트를 보고 cscope 및 tags설정을 했습니다
+cscope 및 ctag 설정에 아래 사이트 참고하였습니다.\
 https://stackoverflow.com/questions/33676829/vim-configuration-for-linux-kernel-development
-
-
-# 5. vim plugin(선택사항) 
-```
-mkdir -p ~/.vim/autoload ~/.vim/bundle && \
-curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
-```
-
-위 커맨드 입력후 ~/.vimrc 파일에 아래 내용 입력하시면 됩니다.
-
-```
-execute pathogen#infect()
-syntax on
-filetype plugin indent on
-```
-
-위 설정이 완료되었으면 최종적으로 아래 커맨드 입력하면 cscope 사용가능합니다
-
-
-git clone https://github.com/joe-skb7/cscope-maps.git ~/.vim/bundle/cscope-maps
