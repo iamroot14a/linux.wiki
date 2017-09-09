@@ -1,6 +1,8 @@
 Welcome to the Iammroot 14 Team wiki!
 
-* [Iamroot Study Log](#iamroot-study-log)
+
+
+* [Iamroot Study Log](https://github.com/iamroot14a/linux/wiki/Iamroot-Study-Log)
 * [Iamroot Study를 위한 git(github) 사용법](#how-to-use-git-for-iamroot-study)
   * [PC에 git 설치 및 소스코드 받기](#get-git-and-source-code)
   * [Source driving 환경 구축하기](#configure-kernel-analysis-env)
