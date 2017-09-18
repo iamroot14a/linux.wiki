@@ -69,6 +69,7 @@ Source driving 환경 설정에 필요한 cscope와 ctag를 빌드하기 위해 
     filetype plugin indent on
     ```
 6. cscope-maps 받기
+
     `git clone https://github.com/joe-skb7/cscope-maps.git ~/.vim/bundle/cscope-maps`
 
 7. 기본적인 설정이 완료되었습니다. 잘 설치가 되었는지 확인하기 위해 소스코드를 확인해봅시다.
